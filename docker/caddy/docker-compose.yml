@@ -8,7 +8,7 @@ networks:
 
 services:
   vaultls:
-    image: ghcr.io/7ritn/vaultls:v1.4.1
+    image: ghcr.io/7ritn/vaultls:v1.5.0
     container_name: vaultls
     restart: unless-stopped
     env_file:
